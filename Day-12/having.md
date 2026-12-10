@@ -25,7 +25,7 @@ FROM employees
 GROUP BY department
 HAVING SUM(salary) > 100000;
 
-## HAVING with AVG()
+## HAVING with AVG().
 
 SELECT department, AVG(salary)
 FROM employees
