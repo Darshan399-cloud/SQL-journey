@@ -1,46 +1,59 @@
 # Day 77 - SQL Database Disaster Recovery and Business Continuity
+# Day 77 - SQL Database Disaster Recovery and Business Continuity
+
+## Overview
+Today I learned how to protect databases against unexpected failures and recover data when a disaster occurs.
 
 ## Topics Covered
-
-- Disaster Recovery (DR)
-- Business Continuity (BC)
 - Database Backup
 - Database Restore
+- Disaster Recovery (DR)
+- Business Continuity (BC)
 - Full Backup
 - Incremental Backup
 - Differential Backup
+- Point-in-Time Recovery (PITR)
 - Recovery Point Objective (RPO)
 - Recovery Time Objective (RTO)
-- Failover
-- Failback
-- Point-in-Time Recovery (PITR)
-
-## What is Disaster Recovery?
-
-Disaster Recovery is the process of restoring database systems after an unexpected failure or disaster.
-
-Examples:
-
-- Server failure
-- Hardware failure
-- Database corruption
-- Accidental data deletion
-- Cyberattack
-- Natural disaster
-
-## What is Business Continuity?
-
-Business Continuity means keeping important business operations running during and after unexpected disruptions.
+- Binary Logging
+- Backup Best Practices
 
 ## Important Concepts
 
-1. Backup: Creating a copy of database data.
-2. Restore: Recovering data from a backup.
-3. RPO: Maximum acceptable data loss measured in time.
-4. RTO: Maximum acceptable recovery time.
-5. Failover: Switching operations to a backup system.
-6. Failback: Returning operations to the primary system.
+### Disaster Recovery (DR)
+Disaster Recovery is the process of restoring a database after unexpected failures such as hardware damage, accidental deletion, or system crashes.
+
+### Business Continuity (BC)
+Business Continuity means keeping important business operations running during and after unexpected problems.
+
+### RPO (Recovery Point Objective)
+RPO defines how much data loss a business can accept.
+
+Example:
+If RPO is 1 hour, the business should be able to recover data with no more than 1 hour of data loss.
+
+### RTO (Recovery Time Objective)
+RTO defines how much time a business can accept for restoring its service.
+
+Example:
+If RTO is 2 hours, the database should be recovered within 2 hours.
+
+## Backup Types
+
+1. Full Backup - Copies the complete database.
+2. Incremental Backup - Saves changes made since the previous backup.
+3. Differential Backup - Saves changes made since the last full backup.
+
+## Practical Database
+Database: dr_practice_db
+
+Table: employees
+
+## Tools
+- MySQL 8.0+
+- MySQL Workbench
+- mysqldump
+- mysql command-line client
 
 ## Learning Outcome
-
-After completing Day 77, you will understand database disaster recovery, backup strategies and business continuity planning.
+I learned how to create database backups, restore databases, understand disaster recovery strategies, and protect important business data.
