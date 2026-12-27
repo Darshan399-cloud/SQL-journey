@@ -31,7 +31,6 @@ Display the top 3 highest-paid employees from the IT department.
 3. What does LIMIT 5 do?
 4. Can LIMIT be used with ORDER BY?
 5. Can LIMIT be used with WHERE?
-6. How do you find the top 3 highest salaries?
 7. How do you find the 3 lowest salaries?
 8. Can LIMIT be used with specific columns?
 9. What happens if LIMIT is greater than the number of records?
